@@ -1,1 +1,1 @@
-[ [images/er-diagram.jpg] ]
+[[images/er-diagram.jpg]]
